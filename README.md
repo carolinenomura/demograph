@@ -5,6 +5,10 @@ com dados de população do IBGE (estimativa 2025).
 
 Projeto desenvolvido durante o treinamento da **UFRJ Analytica**.
 
+🌐 **Demo online:** https://demograph.streamlit.app/
+
+> O backend roda no plano gratuito do Render e dorme após 15 minutos sem uso: a primeira resposta pode levar cerca de 1 minuto.
+
 **Stack:** FastAPI · SQLite · Streamlit · Plotly · Pandas
 
 ## O que faz
@@ -27,7 +31,7 @@ Projeto desenvolvido durante o treinamento da **UFRJ Analytica**.
 ```
 backend/
   app/main.py                                 # app FastAPI
-  app/endpoints/demograph_endpoints.py  # rotas de análise e CRUD 
+  app/endpoints/demograph_endpoints.py  # rotas de análise e CRUD (prefixo /caroline-nomura)
   database.db                                 # banco SQLite do IBGE (precisa estar aqui)
   requirements.txt
 frontend/
